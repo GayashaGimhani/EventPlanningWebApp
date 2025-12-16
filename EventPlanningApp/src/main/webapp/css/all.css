@@ -1,0 +1,22 @@
+@charset "UTF-8";
+
+
+ .footer_image {
+    background: url('${pageContext.request.contextPath}/image/footerImage.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 4310px;
+  }
+
+  .footer_image a {
+    text-decoration: none;
+  }
+
+  .footer_mage a:hover {
+    text-decoration: underline;
+  }
+  
+  
+  
+ 
+  
+  

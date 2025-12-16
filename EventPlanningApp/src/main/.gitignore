@@ -1,0 +1,19 @@
+# Eclipse metadata
+.project
+.classpath
+.settings/
+
+# Java build output
+*.class
+target/
+build/
+
+# Server runtime
+Servers/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
